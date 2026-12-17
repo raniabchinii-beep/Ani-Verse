@@ -13,7 +13,7 @@ DATA_PATH = ROOT / "data" / "top_15000_anime.csv"
 QDRANT_URL = os.getenv("QDRANT_URL", "http://localhost:6333")
 COLLECTION_NAME = "anime_hybrid"
 
-# Models (dense / sparse / reranker are the ones used in labs 15-16)
+# Models (dense / sparse / reranker)
 DENSE_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 SPARSE_MODEL = "Qdrant/bm25"
 RERANK_MODEL = "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1"
@@ -21,7 +21,7 @@ RERANK_MODEL = "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1"
 LLM_MODEL = "openai/gpt-oss-20b"      # answers
 JUDGE_MODEL = "openai/gpt-oss-120b"   # RAGAS judge
 
-# Chunking (same values as lab 10)
+# Chunking 
 CHUNK_SIZE = 1000
 CHUNK_OVERLAP = 100
 

@@ -1,4 +1,4 @@
-"""Retrieval metrics (lab 05 + MRR and hit rate). `q_rels` = relevant anime_ids, `q_ret` = retrieved anime_ids."""
+"""Retrieval metrics. `q_rels` = relevant anime_ids, `q_ret` = retrieved anime_ids."""
 
 
 def precision(k: int, q_rels: list, q_ret: list) -> float:
