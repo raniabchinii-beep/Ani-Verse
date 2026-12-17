@@ -1,7 +1,4 @@
 """Retrieval: Qdrant (dense / sparse / hybrid) + metadata filters + cross-encoder reranking.
-
-Mirrors labs 14 (metadata), 15 (BM25 / hybrid) and 16 (reranking).
-Heavy models are loaded lazily (once) so importing this file is cheap.
 """
 from functools import lru_cache
 

@@ -1,7 +1,7 @@
 """Chunk the anime synopses, embed them (dense + BM25) and store them in Qdrant.
 
 Run:  python -m src.ingesting
-Same recipe as labs 10 / 14 / 15: RecursiveCharacterTextSplitter -> HuggingFace embeddings
+RecursiveCharacterTextSplitter -> HuggingFace embeddings
 + FastEmbed BM25 -> QdrantVectorStore (HYBRID), with a hash on the CSV so we never index twice.
 """
 import hashlib

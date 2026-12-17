@@ -1,4 +1,4 @@
-"""Backend entry point used by the Streamlit app (same role as src/chat.py in invoices_extractor)."""
+"""Backend entry point used by the Streamlit app."""
 from langchain_core.messages import AIMessage, HumanMessage
 
 from src.graph import graph

@@ -1,4 +1,4 @@
-"""Central configuration. Same stack as the course labs (Groq + Qdrant + HuggingFace)."""
+"""Central configuration. Stack(Groq + Qdrant + HuggingFace)."""
 import os
 from pathlib import Path
 
@@ -19,7 +19,7 @@ SPARSE_MODEL = "Qdrant/bm25"
 RERANK_MODEL = "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1"
 
 LLM_MODEL = "openai/gpt-oss-20b"      # answers
-JUDGE_MODEL = "openai/gpt-oss-120b"   # RAGAS judge (bigger than the answering model)
+JUDGE_MODEL = "openai/gpt-oss-120b"   # RAGAS judge
 
 # Chunking (same values as lab 10)
 CHUNK_SIZE = 1000

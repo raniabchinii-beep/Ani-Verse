@@ -1,11 +1,11 @@
-"""The assistant as a LangGraph graph (same building blocks as labs 15 and 16).
+"""The assistant as a LangGraph graph.
 
 START -> analyze -> (route) -> retrieve -> generate -> END        recommendations / questions about one anime
                             -> agent <-> tools -> END              rankings and counts (tool calling)
                             -> chitchat -> END                     greetings, off-topic
 
 analyze  : the LLM reads the question (+ chat history) and returns structured output:
-           intent, English search query, genres / themes / type / min score ... (query rewriting, lab 13)
+           intent, English search query, genres / themes / type / min score ...
 retrieve : Qdrant hybrid search WITH metadata filters, then cross-encoder reranking
 generate : the LLM answers using only the retrieved anime and cites them with [1], [2]...
 """
@@ -171,7 +171,7 @@ def generate(state: AnimeState):
     return {"answer": answer}
 
 
-# ------------------------------------------------------------------ 5. tool-calling agent (lab 16)
+# ------------------------------------------------------------------ 5. tool-calling agent
 AGENT_SYSTEM = SystemMessage(
     "You are an anime assistant. Use the tools for every number, ranking or title: never guess. "
     "Give the MyAnimeList link of the anime you mention. Answer in the language of the user. "

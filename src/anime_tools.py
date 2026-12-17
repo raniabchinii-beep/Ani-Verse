@@ -1,9 +1,8 @@
 """The tools of the assistant, written as PLAIN python functions.
 
-The docstring is what the model reads to decide when to call a tool (lab 08), so write it well.
 These same functions are used twice:
   * src/tools.py       -> wrapped as LangChain tools (tool calling inside LangGraph)
-  * src/mcp_server.py  -> exposed through MCP (usable from Claude Desktop, MCP Inspector...)
+  * src/mcp_server.py  -> exposed through MCP (MCP Inspector...)
 """
 from src.data import GENRE_ALIASES, filter_dataframe, load_anime, normalize_values, vocabulary
 
