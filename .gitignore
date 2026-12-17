@@ -1,0 +1,6 @@
+.env
+__pycache__/
+.ipynb_checkpoints/
+.ragas_cache/
+*.pyc
+.venv/
